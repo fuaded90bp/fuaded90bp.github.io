@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美时尚_欧美潮流生活品牌_欧美风格穿搭美学</title>
+<meta name="description" content="欧美时尚品牌官网，聚焦欧美潮流穿搭、家居与生活方式，提供欧美风格搭配灵感、材质工艺解析与当季企划资讯。">
+<meta name="keywords" content="欧美,欧美时尚,欧美风格,欧美潮流">
+<link rel="canonical" href="https://www.oumei-atelier.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="欧美时尚_欧美潮流生活品牌_欧美风格穿搭美学">
+<meta property="og:description" content="欧美时尚品牌官网，聚焦欧美潮流穿搭、家居与生活方式，提供欧美风格搭配灵感与当季企划资讯。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "欧美",
+  "alternateName": "欧美 ATELIER",
+  "url": "https://www.oumei-atelier.com/",
+  "description": "主营欧美时尚服饰与家居生活用品的品牌，强调欧美潮流的剪裁与材质表达。",
+  "foundingDate": "2014-03-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "streetAddress": "静安区南京西路 1088 号"
+  },
+  "sameAs": ["https://www.oumei-atelier.com/journal", "https://www.oumei-atelier.com/lookbook"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "欧美",
+  "url": "https://www.oumei-atelier.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.oumei-atelier.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#15181d;
+  --ink-2:#39414c;
+  --brand:#1c5d52;
+  --brand-2:#27876f;
+  --accent:#c7894a;
+  --accent-2:#e0b27b;
+  --paper:#f4f2ec;
+  --paper-2:#e8e4d9;
+  --line:#d6d0c2;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 18px 40px -24px rgba(21,24,29,.55);
+  --wrap:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.25;letter-spacing:.01em;font-weight:700;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;}
+.skip:focus{left:12px;top:12px;border-radius:8px;}
+
+/* ============ header ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,242,236,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:clamp(12px,2vw,28px);min-height:66px;}
+.logo{
+  font-size:clamp(21px,2.2vw,26px);
+  font-weight:800;letter-spacing:.16em;
+  color:var(--brand);
+  display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:inline-block;
+}
+.logo small{display:block;font-size:10px;letter-spacing:.34em;color:var(--ink-2);font-weight:600;}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:clamp(8px,1.6vw,22px);}
+.nav a{
+  display:inline-block;padding:8px 4px;font-size:.94rem;font-weight:600;color:var(--ink-2);
+  position:relative;
+}
+.nav a::after{
+  content:"";position:absolute;left:4px;right:4px;bottom:2px;height:2px;
+  background:var(--brand-2);transform:scaleX(0);transform-origin:left;
+  transition:transform .28s ease;
+}
+.nav a:hover::after,.nav a:focus-visible::after,.nav a.active::after{transform:scaleX(1);}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);}
+.burger{
+  margin-left:auto;display:none;width:44px;height:44px;border-radius:10px;
+  border:1px solid var(--line);background:var(--white);
+  align-items:center;justify-content:center;gap:4px;flex-direction:column;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.search-box{display:flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;}
+.search-box input{border:0;outline:0;background:transparent;width:clamp(80px,11vw,140px);font-size:.88rem;color:var(--ink);}
+.search-box input::placeholder{color:#9a948a;}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:999px;font-size:.8rem;
+  padding:6px 14px;font-weight:600;transition:background .22s ease,transform .18s ease;
+}
+.search-box button:hover{background:var(--brand-2);transform:translateY(-1px);}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 88% 12%,rgba(39,135,111,.16),transparent 58%),
+    radial-gradient(90% 80% at 6% 88%,rgba(199,137,74,.20),transparent 60%),
+    var(--paper);
+  padding:clamp(40px,6vw,84px) 0 clamp(48px,6vw,90px);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(20px,4vw,56px);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--brand);background:rgba(28,93,82,.09);
+  padding:6px 14px;border-radius:999px;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(30px,5.1vw,56px);font-weight:800;line-height:1.14;letter-spacing:-.01em;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(180deg,transparent 62%,rgba(224,178,123,.55) 62%);
+}
+.hero-lead{color:var(--ink-2);font-size:clamp(15px,1.3vw,18px);max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;
+  font-weight:700;font-size:.95rem;transition:transform .2s ease,box-shadow .25s ease,background .22s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 14px 26px -16px rgba(28,93,82,.9);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-2);transform:translateY(-2px);}
+.btn-ghost{border:1.5px solid var(--line);color:var(--ink);background:var(--white);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:clamp(18px,3vw,40px);margin-top:28px;flex-wrap:wrap;}
+.hero-stats b{display:block;font-size:clamp(21px,2.4vw,29px);color:var(--brand);font-weight:800;}
+.hero-stats span{font-size:.82rem;color:var(--ink-2);letter-spacing:.06em;}
+.hero-media{position:relative;}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:-14px;bottom:26px;background:var(--white);border-radius:14px;
+  padding:14px 18px;box-shadow:var(--shadow);border-left:4px solid var(--accent);
+  max-width:230px;
+}
+.hero-badge strong{display:block;font-size:.92rem;color:var(--brand);}
+.hero-badge p{margin:2px 0 0;font-size:.8rem;color:var(--ink-2);line-height:1.5;}
+
+/* ============ section base ============ */
+section{padding:clamp(46px,6vw,88px) 0;}
+.sec-head{max-width:720px;margin-bottom:clamp(22px,3vw,40px);}
+.sec-head h2{font-size:clamp(24px,3.4vw,38px);}
+.sec-head p{color:var(--ink-2);margin-bottom:0;}
+.tagline{font-size:.76rem;font-weight:800;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;margin-bottom:10px;display:block;}
+.alt-bg{background:var(--paper-2);}
+.card{
+  background:var(--white);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--accent-2);}
+.card img{aspect-ratio:16/11;object-fit:cover;}
+.card-body{padding:20px 22px 22px;}
+.card h3{font-size:1.08rem;margin-bottom:.4em;}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.card-meta{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.78rem;color:#8b8578;}
+.chip{
+  display:inline-block;padding:3px 11px;border-radius:999px;font-size:.72rem;font-weight:700;
+  background:rgba(28,93,82,.10);color:var(--brand);letter-spacing:.05em;
+}
+.chip.warm{background:rgba(199,137,74,.16);color:#96612a;}
+
+/* ============ filters ============ */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.filter-btn{
+  padding:9px 20px;border-radius:999px;border:1px solid var(--line);background:var(--white);
+  font-size:.88rem;font-weight:600;color:var(--ink-2);transition:all .22s ease;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.collection-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
+  gap:clamp(16px,2.4vw,28px);
+}
+.empty-msg{display:none;color:var(--ink-2);font-size:.94rem;padding:24px 0;}
+
+/* ============ story ============ */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,52px);align-items:center;}
+.story-media img{border-radius:20px;box-shadow:var(--shadow);}
+.story-list li{
+  padding-left:26px;position:relative;margin-bottom:12px;font-size:.94rem;color:var(--ink-2);
+}
+.story-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:12px;height:2px;background:var(--accent);
+}
+.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px;}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 16px;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(20px,2.3vw,28px);color:var(--brand);font-weight:800;}
+.stat span{font-size:.78rem;color:var(--ink-2);letter-spacing:.04em;}
+
+/* ============ journal ============ */
+.journal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:clamp(16px,2.4vw,28px);}
+.article-card .article-actions{
+  display:flex;align-items:center;gap:8px;padding:0 22px 20px;flex-wrap:wrap;
+}
+.act{
+  display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:600;color:var(--ink-2);
+  border:1px solid var(--line);border-radius:999px;padding:6px 13px;background:var(--white);
+  transition:all .2s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px);}
+.act.liked{background:rgba(199,74,74,.10);border-color:#c74a4a;color:#a83434;}
+.act.saved{background:rgba(28,93,82,.10);border-color:var(--brand-2);color:var(--brand);}
+.act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+
+/* ============ faq ============ */
+.faq-list{max-width:840px;}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;padding:20px 44px 20px 0;position:relative;
+  font-weight:700;font-size:1rem;color:var(--ink);
+}
+.faq-q::after{
+  content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);
+  font-size:1.5rem;color:var(--brand-2);font-weight:400;transition:transform .25s ease;
+}
+.faq-item.open .faq-q::after{content:"−";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease;}
+.faq-a p{padding:0 0 20px;font-size:.92rem;color:var(--ink-2);margin:0;}
+.faq-q:hover{color:var(--brand);}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px;border-radius:6px;}
+
+/* ============ newsletter / cta ============ */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand) 0%,#16453e 55%,#0f2f2a 100%);
+  color:#eef4f2;border-radius:24px;padding:clamp(30px,4.6vw,58px);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,3vw,44px);align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,178,123,.35),transparent 68%);
+}
+.cta-band h2{color:#fff;font-size:clamp(23px,3vw,34px);}
+.cta-band p{color:#c6d6d2;margin-bottom:0;font-size:.95rem;}
+.subscribe{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:2;}
+.subscribe input{
+  flex:1 1 190px;min-width:0;padding:13px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.09);color:#fff;outline:0;font-size:.9rem;
+}
+.subscribe input::placeholder{color:#9fb8b3;}
+.subscribe input:focus{border-color:var(--accent-2);background:rgba(255,255,255,.14);}
+.subscribe button{
+  padding:13px 26px;border-radius:999px;background:var(--accent);color:#221a0e;font-weight:700;font-size:.92rem;
+  transition:background .22s ease,transform .2s ease;
+}
+.subscribe button:hover{background:var(--accent-2);transform:translateY(-2px);}
+.form-note{font-size:.78rem;color:#a8c0bb;margin-top:10px;min-height:1.2em;}
+
+/* ============ footer ============ */
+.site-footer{background:#12161a;color:#b9c2c4;padding:clamp(40px,5vw,64px) 0 24px;margin-top:clamp(40px,5vw,70px);}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px);}
+.site-footer h4{color:#fff;font-size:.94rem;letter-spacing:.08em;margin-bottom:14px;}
+.site-footer a{color:#b9c2c4;font-size:.88rem;display:inline-block;padding:3px 0;transition:color .2s ease;}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--accent-2);}
+.footer-about p{font-size:.88rem;max-width:34ch;color:#98a3a6;}
+.footer-logo{font-size:22px;font-weight:800;letter-spacing:.16em;color:#fff;margin-bottom:12px;}
+.footer-bottom{
+  margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.10);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.8rem;color:#7d898c;
+}
+
+/* ============ floating ============ */
+.to-top{
+  position:fixed;right:clamp(14px,2vw,26px);bottom:clamp(14px,2vw,26px);
+  width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .28s ease,transform .28s ease,background .22s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.to-top:hover{background:var(--brand-2);}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.86rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ============ responsive ============ */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px;}
+  .hero-media img{aspect-ratio:16/11;}
+  .story-grid{grid-template-columns:1fr;gap:30px;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats-bar{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:66px;background:var(--paper);
+    border-bottom:1px solid var(--line);max-height:0;overflow:hidden;
+    transition:max-height .34s ease;box-shadow:0 20px 30px -26px rgba(0,0,0,.5);
+  }
+  .nav.open{max-height:420px;}
+  .nav ul{flex-direction:column;gap:0;padding:10px clamp(16px,4vw,32px) 18px;}
+  .nav li{border-bottom:1px solid var(--line);}
+  .nav a{display:block;padding:13px 0;}
+  .search-box{display:none;}
+  .hero-stats{gap:20px;}
+  .hero-badge{left:12px;bottom:12px;max-width:200px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats-bar{grid-template-columns:1fr 1fr;gap:12px;}
+}
+@media (max-width:480px){
+  .collection-grid,.journal-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:31px;}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="欧美 品牌首页">
+      欧美<small>ATELIER</small>
+    </a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#collections">当季企划</a></li>
+        <li><a href="#craft">材质工艺</a></li>
+        <li><a href="#journal">风格笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与订阅</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索企划/单品" aria-label="输入关键词搜索">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">欧美风格 · 当季主线</span>
+        <h1>把<em>欧美</em>的剪裁与日常，穿成自己的节奏</h1>
+        <p class="hero-lead">我们相信欧美潮流并非堆叠元素，而是关于比例、材质与生活场景的判断。自 2014 年起，欧美以“耐穿、可叠搭、跨季节”为设计前提，把欧美风格的廓形语言转译为适合东方日常的衣橱方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collections">浏览当季欧美企划</a>
+          <a class="btn btn-ghost" href="#journal">阅读风格笔记</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><span>年造型沉淀</span></div>
+          <div><b>86</b><span>款主线单品</span></div>
+          <div><b>4.8</b><span>顾客满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="欧美风格秋冬大衣与针织叠搭的街拍造型">
+        <div class="hero-badge">
+          <strong>本季主题：轻量叠搭</strong>
+          <p>用一件结构感外套完成从通勤到周末的切换。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS -->
+  <section id="collections">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Collections</span>
+        <h2>当季欧美企划：按场景选，而不是按流行选</h2>
+        <p>下表按系列整理本季重点单品与套装组合。点击标签即可筛选，帮助你快速定位到适合自己生活节奏的欧美造型方向。</p>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="系列筛选">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="filter-btn" data-filter="outer" role="tab" aria-selected="false">外套</button>
+        <button class="filter-btn" data-filter="knit" role="tab" aria-selected="false">针织</button>
+        <button class="filter-btn" data-filter="tailor" role="tab" aria-selected="false">西装</button>
+        <button class="filter-btn" data-filter="home" role="tab" aria-selected="false">家居</button>
+      </div>
+      <div class="collection-grid" id="collectionGrid">
+        <article class="card" data-cat="outer">
+          <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=70" alt="欧美风格双面呢短大衣，卡其色立领设计">
+          <div class="card-body">
+            <span class="chip">外套</span>
+            <h3>双面呢短大衣 · 卡其</h3>
+            <p>重量减轻 18% 的羊毛混纺，落肩设计保留欧美廓形的松弛感，内搭针织也不显臃肿。</p>
+            <div class="card-meta">羊毛混纺 · 可机洗 · 四色可选</div>
+          </div>
+        </article>
+        <article class="card" data-cat="outer">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=70" alt="欧美风皮夹克搭配浅色内搭的日常造型">
+          <div class="card-body">
+            <span class="chip">外套</span>
+            <h3>植鞣羊皮机车夹克</h3>
+            <p>皮面做旧处理，肩线略宽，配合欧美街头常见的短款比例，适合上下装做出明显腰线。</p>
+            <div class="card-meta">植鞣羊皮 · 线缝加固 · 两色</div>
+          </div>
+        </article>
+        <article class="card" data-cat="knit">
+          <img src="https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=700&q=70" alt="欧美风格粗针织高领毛衣的叠穿细节">
+          <div class="card-body">
+            <span class="chip">针织</span>
+            <h3>粗针高领毛衣</h3>
+            <p>7 针粗棒针织，领口回弹经过 200 次拉伸测试，作为欧美叠搭中的内层核心单品。</p>
+            <div class="card-meta">羊绒混纺 · 防起球 · 五色</div>
+          </div>
+        </article>
+        <article class="card" data-cat="knit">
+          <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=700&q=70" alt="欧美风开衫与衬衫叠搭的通勤装束">
+          <div class="card-body">
+            <span class="chip">针织</span>
+            <h3>落肩针织开衫</h3>
+            <p>门襟加厚罗纹，前短后长剪裁，让欧美风格的层次感不必依赖复杂配饰。</p>
+            <div class="card-meta">棉羊毛 · 中厚 · 三色</div>
+          </div>
+        </article>
+        <article class="card" data-cat="tailor">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" alt="欧美风格宽肩西装外套的正面轮廓展示">
+          <div class="card-body">
+            <span class="chip">西装</span>
+            <h3>宽肩单排西装</h3>
+            <p>借自欧美男装剪裁的肩部结构，收腰一厘米带来利落轮廓，通勤与晚宴都成立。</p>
+            <div class="card-meta">精纺羊毛 · 半衬里 · 两色</div>
+          </div>
+        </article>
+        <article class="card" data-cat="tailor">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=70" alt="欧美风直筒西裤与衬衫的经典搭配">
+          <div class="card-body">
+            <span class="chip">西装</span>
+            <h3>高腰直筒西裤</h3>
+            <p>裤长留出翻边余量，适合搭配欧美风格常见的短靴与乐福鞋，比例自行调节。</p>
+            <div class="card-meta">弹力混纺 · 四码 · 两色</div>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=70" alt="欧美现代风格客厅，亚麻沙发与木质家具">
+          <div class="card-body">
+            <span class="chip warm">家居</span>
+            <h3>亚麻混纺沙发套组</h3>
+            <p>把欧美居家的“可躺、可洗、可换”理念带回客厅，面料耐磨且随季节更换色彩。</p>
+            <div class="card-meta">亚麻混纺 · 可拆洗 · 六色</div>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=700&q=70" alt="欧美工业风餐厅的木桌与金属吊灯">
+          <div class="card-body">
+            <span class="chip warm">家居</span>
+            <h3>橡木餐桌 · 长凳套组</h3>
+            <p>实木拼接保留纹理差异，桌面做哑光处理，呼应欧美家居中粗粝与温暖并存的气质。</p>
+            <div class="card-meta">实木橡木 · 三种尺寸</div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg">没有找到匹配的欧美企划，换一个标签试试。</p>
+    </div>
+  </section>
+
+  <!-- CRAFT / STORY -->
+  <section id="craft" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Craft &amp; Materials</span>
+        <h2>材质工艺：欧美风格真正的门槛在细节里</h2>
+        <p>一件衣服能不能承担欧美风格必需的“轮廓感”，取决于面料克重、里布走向与车缝密度。我们把工艺标准公开，让每一次选择都有依据。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-media">
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=70" alt="欧美服饰工艺现场，裁缝在工作台上整理面料">
+        </div>
+        <div>
+          <h3>从面料到成衣的四道关卡</h3>
+          <p>欧美风格重视结构与垂坠的平衡，因此我们把研发流程拆成四个可验证的环节：面料筛选、版型试穿、工艺测试与成品复核。任何一环不达标，整批返工。</p>
+          <ul class="story-list">
+            <li>面料筛选：克重、缩水率与起球等级三项同时达标才进入打样。</li>
+            <li>版型试穿：至少 3 个身高区间的试穿反馈，调整肩宽与袖长比例。</li>
+            <li>工艺测试：拉链与纽扣做 5 万次开合测试，缝线密度不低于每 3 厘米 12 针。</li>
+            <li>成品复核：逐件检查里布走向与领口对称，误差控制在 2 毫米内。</li>
+          </ul>
+          <p>这套标准让欧美系列的复购率达到 41%，也让我们在跨季节穿搭中保持稳定的轮廓输出。</p>
+        </div>
+      </div>
+      <div class="stats-bar">
+        <div class="stat"><strong>12 针</strong><span>每 3 厘米缝线密度</span></div>
+        <div class="stat"><strong>200 次</strong><span>领口拉伸回弹测试</span></div>
+        <div class="stat"><strong>2 mm</strong><span>成品对称误差上限</span></div>
+        <div class="stat"><strong>41%</strong><span>年度复购顾客占比</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Style Journal</span>
+        <h2>风格笔记：关于欧美穿搭与生活方式的观察</h2>
+        <p>我们把选品会上的讨论、面料市场的见闻与顾客来信整理成笔记，记录欧美潮流在本地面貌中的变化。</p>
+      </div>
+      <div class="journal-grid" id="journalGrid">
+        <article class="card article-card" data-tags="穿搭 比例">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=70" alt="欧美风格从头到脚的层次穿搭示范">
+          <div class="card-body">
+            <span class="chip warm">穿搭</span>
+            <h3>三层叠穿为什么比两件更利落</h3>
+            <p>欧美穿搭常被误解为“加件外套”。实际上，三层结构的关键在于隐藏的中间层：它负责把视线从肩部引向腰部，让整体轮廓不至于发散。</p>
+            <div class="card-meta">2026-11-28 · 阅读 6 分钟</div>
+          </div>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="count">128</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card" data-tags="面料 工艺">
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=700&q=70" alt="欧美风针织面料近景，展示纹理与织法">
+          <div class="card-body">
+            <span class="chip">面料</span>
+            <h3>羊毛混纺的克重选择指南</h3>
+            <p>350 克与 480 克不只是厚薄差异，它决定了衣服在室内的松弛度与外出的挺括度。我们给出不同季节克重选择的对照判断。</p>
+            <div class="card-meta">2026-11-16 · 阅读 5 分钟</div>
+          </div>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="count">96</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card" data-tags="家居 生活">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=700&q=70" alt="欧美现代家居空间里的布艺沙发与落地灯">
+          <div class="card-body">
+            <span class="chip warm">家居</span>
+            <h3>把欧美客厅的“可换代”做进预算</h3>
+            <p>与其一次买齐，不如先定沙发套与灯罩。可替换的布艺让欧美家居风格能随季节、随心情更新，而不必整屋重做。</p>
+            <div class="card-meta">2026-11-02 · 阅读 7 分钟</div>
+          </div>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="count">74</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card" data-tags="潮流 趋势">
+          <img src="https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=700&q=70" alt="街头欧美潮流造型，宽松廓形外套与直筒裤">
+          <div class="card-body">
+            <span class="chip">潮流</span>
+            <h3>2027 春夏欧美轮廓的四个信号</h3>
+            <p>肩线继续外扩，但腰线开始回归；色彩从高饱和转向低饱和暖调。我们在最新一轮面料展上看到的四个信号，已整理成本季选品方向。</p>
+            <div class="card-meta">2026-10-21 · 阅读 4 分钟</div>
+          </div>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="count">153</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card" data-tags="穿搭 通勤">
+          <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=700&q=70" alt="欧美通勤风白衬衫搭西装裤的搭配示范">
+          <div class="card-body">
+            <span class="chip">通勤</span>
+            <h3>通勤场景下的欧美极简配色</h3>
+            <p>深绿、驼色与灰蓝构成了本季最稳定的通勤配色。我们把三种颜色的互换思路整理成表，早上出门不再纠结。</p>
+            <div class="card-meta">2026-10-08 · 阅读 5 分钟</div>
+          </div>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="count">88</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card" data-tags="对话 人物">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="欧美服饰设计师在工作室中整理样衣">
+          <div class="card-body">
+            <span class="chip">人物</span>
+            <h3>与版师的对谈：为什么要多留一厘米</h3>
+            <p>“多留一厘米”听起来像妥协，其实是给穿着者留下身体与风格自由的余量。版师陈野谈了欧美廓形在亚洲体型上的调校经验。</p>
+            <div class="card-meta">2026-09-25 · 阅读 6 分钟</div>
+          </div>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="count">61</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于尺码、面料与售后，这里整理了顾客最常问到的问题。点击任意问题即可展开详细说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欧美风格单品如何选择尺码？</button>
+          <div class="faq-a"><p>我们的版型偏常规，肩宽与胸围之间保留了叠穿的余量。建议优先核对肩宽与袖长两项数据；若在两码之间纠结，习惯叠穿的顾客可以选大一码，单穿为主的顾客按常穿尺码即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">羊毛混纺需要如何日常保养？</button>
+          <div class="faq-a"><p>建议每三次穿着后用软毛刷顺着毛流清理表面，并平铺晾置一天再收进衣柜。标注可机洗的款式请使用羊毛专用程序与冷水，脱水时间不宜超过三分钟。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线上购买的欧美系列支持试穿退换吗？</button>
+          <div class="faq-a"><p>支持。签收后 14 天内可申请退换，商品需保留吊牌且无穿着痕迹。我们会承担首次退换的物流费用，并在收到商品后三个工作日内完成复核。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家居系列是否提供尺寸定制？</button>
+          <div class="faq-a"><p>橡木餐桌与长凳套组提供三种标准尺寸；沙发套组可依据常见沙发规格返修，但需提供长宽高与扶手宽度数据，周期约为 18 个工作日。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">订阅会员能获得哪些内容？</button>
+          <div class="faq-a"><p>会员将收到每季欧美企划的提前预览、面料工艺解析与专属活动邀请，并可在每次上新时获得优先购买提醒，随时可取消订阅。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅欧美企划通讯</h2>
+          <p>每月一封信：当季搭配灵感、面料观察与线下活动预告。我们不做频繁打扰，只把值得的更新送到你手上。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subscribeForm">
+            <input type="email" id="emailInput" placeholder="你的邮箱地址" aria-label="输入邮箱地址" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="form-note" id="formNote" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo">欧美</div>
+        <p>以欧美潮流为方法论的服饰与家居品牌。我们关注剪裁、材质与场景的真实关系，让每一件单品都能被反复穿着与使用。</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#collections">当季企划</a></li>
+          <li><a href="#craft">材质工艺</a></li>
+          <li><a href="#journal">风格笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#faq">尺码建议</a></li>
+          <li><a href="#faq">保养指南</a></li>
+          <li><a href="#faq">退换政策</a></li>
+          <li><a href="#contact">订阅通讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#contact">门店预约</a></li>
+          <li><a href="#contact">合作洽谈</a></li>
+          <li><a href="#contact">媒体咨询</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 欧美 ATELIER 保留所有权利。</span>
+      <span>上海市静安区南京西路 1088 号 · 服务时间 10:00–20:00</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#collectionGrid .card'));
+  var emptyMsg = document.getElementById('emptyMsg');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active'); btn.setAttribute('aria-selected','true');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      emptyMsg.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* ---------- 搜索过滤 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  function runSearch(term){
+    var q = term.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var ok = !q || text.indexOf(q) !== -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    // 同步重置筛选按钮状态
+    filterBtns.forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-filter') === 'all' && !q);
+      b.setAttribute('aria-selected', b.classList.contains('active') ? 'true' : 'false');
+    });
+    emptyMsg.style.display = shown ? 'none' : 'block';
+    if(q){
+      showToast(shown ? '找到 ' + shown + ' 个匹配的欧美企划' : '未找到相关内容，换个关键词试试');
+      document.getElementById('collections').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch(searchInput.value);
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ runSearch(''); }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? n + 1 : n - 1;
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这篇欧美风格笔记' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0] + '#journal';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+      } else {
+        var tmp = document.createElement('input');
+        tmp.value = url; document.body.appendChild(tmp); tmp.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(err){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(tmp);
+      }
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      // 收起其它项
+      document.querySelectorAll('#faqList .faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subscribeForm = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formNote = document.getElementById('formNote');
+  subscribeForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formNote.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      formNote.style.color = '#f0c9a0';
+      return;
+    }
+    formNote.textContent = '订阅成功，我们将在下个企划发布前通知你。';
+    formNote.style.color = '#e0b27b';
+    emailInput.value = '';
+    showToast('已成功订阅欧美企划通讯');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['collections','craft','journal','faq','contact'];
+  var navLinks = document.querySelectorAll('.nav a');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        navLinks.forEach(function(l){
+          l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id);
+        });
+      }
+    });
+  }, {rootMargin:'-55% 0px -40% 0px'});
+  sections.forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) io.observe(el);
+  });
+})();
+</script>
+</body>
+  </html>
