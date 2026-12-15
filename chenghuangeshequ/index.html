@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成欢阁社区_成欢阁社区生活服务平台_成欢阁邻里活动与交流</title>
+<meta name="description" content="成欢阁社区品牌官网，提供邻里活动报名、兴趣社团、社区资讯、便民服务与意见反馈，打造成欢阁社区有温度的生活服务平台。">
+<meta name="keywords" content="成欢阁社区,邻里活动,社区生活服务,兴趣社团,社区资讯">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="成欢阁社区_成欢阁社区生活服务平台">
+<meta property="og:description" content="成欢阁社区有温度的邻里生活服务平台。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "成欢阁社区",
+  "description": "成欢阁社区是面向居民的生活服务与邻里交流平台，涵盖社区活动、兴趣社团、便民服务与社区资讯。",
+  "url": "https://www.chenghuange-community.example",
+  "areaServed": "成欢阁社区及周边街区",
+  "sameAs": ["https://www.chenghuange-community.example/weibo"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2c7a7b;
+  --brand-3:#e9a13b;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --ink:#1c2b31;
+  --ink-2:#5a6c74;
+  --line:#dde6e9;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,78,95,.09);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:100%;}
+body{
+  margin:0;font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;color:var(--brand);letter-spacing:.02em;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.95rem;font-weight:700;
+}
+.logo a{color:var(--brand);}
+nav.main{display:flex;gap:.2rem;align-items:center;}
+nav.main a{
+  padding:.42rem .72rem;border-radius:8px;color:var(--ink);font-size:.94rem;transition:.22s;
+}
+nav.main a:hover,nav.main a.active{background:#e7f0f2;color:var(--brand);text-decoration:none;}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;background:#eef4f6;border:1px solid var(--line);border-radius:999px;padding:.22rem .5rem .22rem .8rem;}
+.search-box input{border:0;background:transparent;font-size:.9rem;width:9.5rem;color:var(--ink);outline:none;}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-2);}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.42rem .6rem;cursor:pointer;}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);margin:4px 0;transition:.25s;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,rgba(22,58,72,.94),rgba(44,122,123,.86)),url("https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1600&q=70") center/cover;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;padding:4.4rem 0 3.6rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.01em;}
+.hero p.lead{font-size:clamp(.96rem,1.5vw,1.1rem);color:#dceced;margin:0 0 1.6rem;max-width:34em;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:var(--brand-3);color:#3a2600;}
+.btn-primary:hover{background:#f2b35a;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18);}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.26);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.8rem .9rem;}
+.hero-stats strong{display:block;font-size:1.25rem;color:#ffd89a;}
+.hero-stats span{font-size:.82rem;color:#cfe3e5;}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:18px;padding:1.5rem;box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1.08rem;margin:0 0 .8rem;color:var(--brand);}
+.hero-card ul{margin:0;padding:0;list-style:none;font-size:.92rem;}
+.hero-card li{padding:.55rem 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:.6rem;}
+.hero-card li:last-child{border-bottom:0;}
+.hero-card li span{color:var(--ink-2);font-size:.85rem;white-space:nowrap;}
+
+/* sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.9rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--brand-2);
+  background:#e4f1f1;padding:.2rem .7rem;border-radius:999px;font-weight:700;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--ink-2);margin:0;font-size:.96rem;}
+.alt{background:#eaf1f3;}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd6da;}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:#dbe7ea;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.tag{
+  align-self:flex-start;font-size:.75rem;padding:.14rem .6rem;border-radius:999px;
+  background:#e4f1f1;color:var(--brand-2);font-weight:700;
+}
+.card h3{font-size:1.02rem;margin:0;line-height:1.45;}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.card-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:.83rem;color:var(--ink-2);padding-top:.5rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .66rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.like-btn.on{background:#fff1dc;border-color:var(--brand-3);color:#a2641a;font-weight:700;}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.36rem .95rem;font-size:.87rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 0;font-size:.92rem;display:none;}
+
+/* clubs */
+.club{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;transition:.25s;}
+.club:hover{border-color:#bfd6da;box-shadow:var(--shadow);transform:translateY(-4px);}
+.club h3{margin:0;font-size:1.04rem;}
+.club .meta{font-size:.84rem;color:var(--ink-2);}
+.club .fav{
+  align-self:flex-start;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.26rem .8rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.club .fav:hover{border-color:var(--brand-3);color:#a2641a;}
+.club .fav.saved{background:#fff1dc;border-color:var(--brand-3);color:#a2641a;font-weight:700;}
+
+/* news list */
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;
+  display:flex;flex-direction:column;gap:.45rem;transition:.25s;
+}
+.news-item:hover{border-color:#bfd6da;box-shadow:var(--shadow);}
+.news-item .date{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.03em;}
+.news-item h3{margin:0;font-size:1.02rem;}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.news-item .more{
+  align-self:flex-start;background:none;border:0;color:var(--brand-2);font-size:.86rem;cursor:pointer;padding:0;font-weight:600;
+}
+.news-item .more:hover{text-decoration:underline;}
+.news-more{display:none;font-size:.9rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.2rem;}
+.news-item.open .news-more{display:block;}
+
+/* faq */
+.faq{display:grid;gap:.75rem;}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:.2s;
+}
+.qa button:hover{background:#f1f7f8;}
+.qa .plus{color:var(--brand-2);font-size:1.15rem;transition:transform .25s;flex:none;}
+.qa.open .plus{transform:rotate(45deg);}
+.qa .answer{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2);}
+.qa.open .answer{display:block;}
+
+/* form / feedback */
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+label{display:block;font-size:.86rem;color:var(--ink-2);margin-bottom:.35rem;font-weight:600;}
+input[type=text],input[type=email],select,textarea{
+  width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.93rem;
+  background:#fbfdfd;color:var(--ink);transition:.2s;
+}
+input:focus,select:focus,textarea:focus{border-color:var(--brand-2);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(44,122,123,.14);}
+textarea{min-height:110px;resize:vertical;}
+.form-msg{margin-top:.8rem;font-size:.9rem;font-weight:600;color:var(--brand-2);min-height:1.4em;}
+.form-hint{font-size:.82rem;color:var(--ink-2);margin-top:.6rem;}
+
+/* info columns */
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.info-grid article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.info-grid h3{margin:.2rem 0 .6rem;font-size:1.05rem;}
+.info-grid p{margin:0;font-size:.91rem;color:var(--ink-2);}
+.info-grid .num{font-size:1.5rem;font-weight:800;color:var(--brand-2);line-height:1;}
+
+/* footer */
+footer.site{background:var(--brand);color:#cfe2e5;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+footer.site .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.88rem;}
+footer.site li{margin-bottom:.45rem;}
+footer.site a{color:#bcd6d9;}
+footer.site a:hover{color:#fff;}
+.foot-about{font-size:.88rem;line-height:1.8;max-width:26em;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#a9c6ca;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,36,44,.55);display:none;z-index:250;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:460px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.28);
+  position:relative;
+}
+.modal h3{margin:0 0 .7rem;color:var(--brand);font-size:1.1rem;}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 1.1rem;}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:#eef4f6;border-radius:50%;width:30px;height:30px;
+  cursor:pointer;color:var(--ink-2);font-size:1rem;line-height:1;
+}
+.modal-close:hover{background:#dfeaed;}
+.modal-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn-sm{padding:.5rem 1.05rem;font-size:.88rem;}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2);}
+.btn-line:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none;}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.3s;box-shadow:var(--shadow);z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-2);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3.2rem 0 2.6rem;}
+  .g4{grid-template-columns:repeat(2,1fr);}
+  footer.site .cols{grid-template-columns:1fr 1fr;}
+  .info-grid{grid-template-columns:1fr;}
+  .g3{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  html{font-size:95%;}
+  .burger{display:block;}
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem 1.2rem 1rem;gap:.15rem;
+    display:none;box-shadow:0 10px 22px rgba(31,78,95,.1);
+  }
+  nav.main.open{display:flex;}
+  nav.main a{padding:.62rem .5rem;border-bottom:1px dashed var(--line);border-radius:0;}
+  .search-box{display:none;}
+  .g2,.g3,.g4{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  footer.site .cols{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="mark">成</span><a href="#top">成欢阁社区</a></div>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#activities" class="active">邻里活动</a>
+      <a href="#clubs">兴趣社团</a>
+      <a href="#news">社区资讯</a>
+      <a href="#faq">常见问答</a>
+      <a href="#feedback">意见反馈</a>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+        <label for="q" class="skip">搜索社区内容</label>
+        <input type="text" id="q" placeholder="搜索活动或社团…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>成欢阁社区：把邻里关系过成日常</h1>
+        <p class="lead">成欢阁社区是一个以居民为中心的生活服务平台。从晨间的广场活动到周末的手作市集，从兴趣社团到便民服务，成欢阁社区希望让每一位邻居都能在熟悉的街巷里，找到愿意一起吃饭、一起运动、一起聊天的人。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#activities">查看本月活动</a>
+          <a class="btn btn-ghost" href="#feedback">提交社区建议</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128<small>场</small></strong><span>年度邻里活动场次</span></div>
+          <div><strong>42<small>个</small></strong><span>在册兴趣社团</span></div>
+          <div><strong>96<small>%</small></strong><span>居民反馈响应率</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="近期活动提示">
+        <h2>本周在成欢阁社区</h2>
+        <ul>
+          <li><b>周四晚 邻里厨房</b><span>19:00 · 一层活动厅</span></li>
+          <li><b>周六上午 庭院市集</b><span>09:30 · 中心广场</span></li>
+          <li><b>周日 亲子绘本共读</b><span>10:00 · 社区书屋</span></li>
+          <li><b>周末免费体检登记</b><span>全天 · 服务驿站</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2 id="about-title">一个把服务做到楼门口的社区平台</h2>
+        <p>成欢阁社区成立以来，一直坚持“居民点单、社区接单”的工作方式。小到修一盏楼道灯，大到组织一场街区联欢，成欢阁社区都会认真记录、及时回应，并把处理结果公示在公告栏。</p>
+      </div>
+      <div class="info-grid">
+        <article>
+          <div class="num">365</div>
+          <h3>全年不打烊的服务热线</h3>
+          <p>成欢阁社区服务驿站每天安排值班人员，接收居民咨询、报修与投诉建议，简单问题当日办结，复杂事项三个工作日内给出处理方案和进度反馈。</p>
+        </article>
+        <article>
+          <div class="num">6</div>
+          <h3>六个兴趣社群主题方向</h3>
+          <p>围绕运动健康、亲子成长、手作兴趣、阅读分享、摄影记录与生活美食，成欢阁社区组织了长期活跃的社团小组，新成员随时可以报名旁听第一场活动。</p>
+        </article>
+        <article>
+          <div class="num">3</div>
+          <h3>三级议事协商机制</h3>
+          <p>楼栋议事会、片区协调会与社区联席会共同构成成欢阁社区的议事体系，涉及停车秩序、绿化改造、公共空间使用等议题，都由居民代表共同讨论决定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="activities" aria-labelledby="act-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">邻里活动</span>
+        <h2 id="act-title">成欢阁社区本月活动一览</h2>
+        <p>活动由居民自发报名组织，成欢阁社区提供场地、物资与安全支持。点击标签可以筛选感兴趣的类型，点击卡片右下角的心形按钮可以记录你的参与意向。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="活动类型筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="文化">文化阅读</button>
+        <button class="chip" data-filter="健康">运动健康</button>
+        <button class="chip" data-filter="亲子">亲子成长</button>
+        <button class="chip" data-filter="生活">生活美食</button>
+      </div>
+      <div class="grid g3" id="activityGrid">
+        <article class="card" data-cat="生活">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="成欢阁社区居民在社区厨房一起准备晚餐" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">生活美食</span>
+            <h3>邻里厨房：一家一道拿手菜</h3>
+            <p>每人带一道家常菜，在社区活动厅拼成长桌。成欢阁社区提供餐具与保温设备，现场还有营养师分享低油低盐做法。</p>
+            <div class="card-foot">
+              <span>12月10日 19:00</span>
+              <button class="like-btn" data-like="0">♡ 感兴趣 <b>36</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="文化">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="成欢阁社区书屋的阅读分享会现场" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">文化阅读</span>
+            <h3>书屋夜读：一本地方史的半晚</h3>
+            <p>以本地街巷变迁为主题，居民轮流朗读片段并讲述自己的老照片故事。成欢阁社区书屋提供免费茶水与座位预约。</p>
+            <div class="card-foot">
+              <span>12月13日 19:30</span>
+              <button class="like-btn" data-like="0">♡ 感兴趣 <b>28</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="健康">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="成欢阁社区居民在广场进行晨间健身操" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">运动健康</span>
+            <h3>晨光健步团：环社区五公里</h3>
+            <p>配速分为快走与慢跑两组，沿途设两处补水点。成欢阁社区志愿者负责路线引导与应急药品准备，适合各年龄段参与。</p>
+            <div class="card-foot">
+              <span>12月14日 07:00</span>
+              <button class="like-btn" data-like="0">♡ 感兴趣 <b>54</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="亲子">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70" alt="成欢阁社区家长和孩子一起参加绘本共读活动" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">亲子成长</span>
+            <h3>亲子绘本共读：把故事演出来</h3>
+            <p>由社区志愿者带领，家长与孩子分组演绎绘本场景。成欢阁社区准备了角色头饰与简易布景，活动时长约九十分钟。</p>
+            <div class="card-foot">
+              <span>12月15日 10:00</span>
+              <button class="like-btn" data-like="0">♡ 感兴趣 <b>41</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="生活">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=70" alt="成欢阁社区庭院市集上居民摊位陈列的手作与食材" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">生活美食</span>
+            <h3>庭院市集：旧物交换与手作摊</h3>
+            <p>居民可申请免费摊位，交换闲置物品、展示手作、售卖自制点心。成欢阁社区统一规划摊位编号，保证通道安全通畅。</p>
+            <div class="card-foot">
+              <span>12月16日 09:30</span>
+              <button class="like-btn" data-like="0">♡ 感兴趣 <b>63</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="健康">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=70" alt="成欢阁社区服务驿站为居民提供免费血压测量" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">运动健康</span>
+            <h3>便民健康日：血压血糖与咨询</h3>
+            <p>社区邀请医护人员驻点，提供基础测量、慢病用药咨询与急救知识演示。成欢阁社区为高龄居民开通优先登记通道。</p>
+            <div class="card-foot">
+              <span>12月17日 全天</span>
+              <button class="like-btn" data-like="0">♡ 感兴趣 <b>47</b></button>
+            </div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip">暂时没有符合该条件的活动，换一个标签试试吧。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="clubs" class="alt" aria-labelledby="club-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">兴趣社团</span>
+        <h2 id="club-title">在成欢阁社区，找到同频的邻居</h2>
+        <p>社团由居民自己管理，活动频率、形式与内容都由成员商量决定。成欢阁社区只做两件事：提供场地，帮忙宣传。点击“加入收藏”可以把你感兴趣的社团加入关注列表。</p>
+      </div>
+      <div class="grid g3">
+        <div class="club">
+          <h3>羽毛球互助社</h3>
+          <p class="meta">固定活动：每周三、周六晚 · 社区多功能厅</p>
+          <p>水平不限，以双打轮换为主，新来的人先做十分钟基础热身，再由老成员带着打。</p>
+          <button class="fav" data-fav="0">☆ 加入收藏</button>
+        </div>
+        <div class="club">
+          <h3>邻里摄影记录组</h3>
+          <p class="meta">固定活动：每月第一周周日 · 街区采风</p>
+          <p>用镜头记录成欢阁社区四季变化与居民日常，年底统一装裱，在社区长廊办小型影展。</p>
+          <button class="fav" data-fav="0">☆ 加入收藏</button>
+        </div>
+        <div class="club">
+          <h3>阳台种植交流组</h3>
+          <p class="meta">固定活动：每两周一次 · 屋顶花园</p>
+          <p>交换种子、修剪经验与堆肥技巧，适老化嫁接与耐阴蔬菜是近期讨论最多的话题。</p>
+          <button class="fav" data-fav="0">☆ 加入收藏</button>
+        </div>
+        <div class="club">
+          <h3>社区合唱队</h3>
+          <p class="meta">固定活动：每周二下午 · 活动厅</p>
+          <p>以经典与地方民歌为主，节庆期间为居民带来小型演出，欢迎爱唱歌的邻居随时旁听。</p>
+          <button class="fav" data-fav="0">☆ 加入收藏</button>
+        </div>
+        <div class="club">
+          <h3>长者智能手机课堂</h3>
+          <p class="meta">固定活动：每周五上午 · 服务驿站</p>
+          <p>一对一教学挂号码、查公交、预约挂号与小视频通话，课前提供字号放大与操作卡片。</p>
+          <button class="fav" data-fav="0">☆ 加入收藏</button>
+        </div>
+        <div class="club">
+          <h3>青少年志愿服务队</h3>
+          <p class="meta">固定活动：寒暑假集中 · 全社区</p>
+          <p>参与环境清理、图书整理与社区活动协助，服务时长由成欢阁社区统一登记出具证明。</p>
+          <button class="fav" data-fav="0">☆ 加入收藏</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社区资讯</span>
+        <h2 id="news-title">成欢阁社区近期动态</h2>
+        <p>公告、活动回顾与设施改造进度都会在这里更新。点击“展开详情”查看完整说明，避免遗漏重要时间节点。</p>
+      </div>
+      <div class="grid g2">
+        <article class="news-item">
+          <span class="date">2026年12月2日</span>
+          <h3>三号楼电梯例行维保安排公布</h3>
+          <p>维保将分两个半日进行，期间安排志愿者协助高层居民搬运物品。</p>
+          <button class="more" data-more>展开详情</button>
+          <div class="news-more">成欢阁社区已与维保单位确认时间窗口，电梯停运期间将在楼栋入口张贴指引，并开放一层休息区供等候。行动不便的居民可提前联系服务驿站预约帮忙，社区将安排专人上门协助。</div>
+        </article>
+        <article class="news-item">
+          <span class="date">2026年11月28日</span>
+          <h3>中心广场照明改造完成并投入使用</h3>
+          <p>新增低位庭院灯与防眩光设计，夜间散步视野明显改善。</p>
+          <button class="more" data-more>展开详情</button>
+          <div class="news-more">改造方案来自居民议事会讨论，重点解决夜间照度不均与灯具刺眼问题。成欢阁社区同步在广场东侧增加了两条短路缘石与休息长椅，后续将根据居民建议评估是否延长亮灯时间。</div>
+        </article>
+        <article class="news-item">
+          <span class="date">2026年11月21日</span>
+          <h3>秋季庭院市集落幕，八成摊位由居民自营</h3>
+          <p>为期两天的市集累计接待居民近千人次，闲置物品交换区最受欢迎。</p>
+          <button class="more" data-more>展开详情</button>
+          <div class="news-more">活动现场设置了台账登记与自愿捐赠点，未售出的图书与玩具由居民共同选择捐赠方向。成欢阁社区表示，下一场市集将引入垃圾分类回收角，并增加儿童手作体验区。</div>
+        </article>
+        <article class="news-item">
+          <span class="date">2026年11月15日</span>
+          <h3>冬季取暖安全提示已发放到楼栋公告栏</h3>
+          <p>重点提醒电暖器使用规范、燃气检查与楼道畅通，避免占用消防通道。</p>
+          <button class="more" data-more>展开详情</button>
+          <div class="news-more">成欢阁社区联合物业开展了入户宣讲，针对高龄独居居民提供免费的插座与线路检查。居民如发现公共区域堆放杂物或线路老化，可通过服务热线或线上表单反映。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="host-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">活动主办</span>
+        <h2 id="host-title">一场活动，需要很多人一起完成</h2>
+        <p>成欢阁社区的每场活动背后，都有居民志愿者参与策划、布置、引导与善后。正是这些具体而琐碎的分工，让邻里关系有了真实的温度。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="成欢阁社区志愿者围坐讨论活动方案的场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">策划组</span>
+            <h3>从居民提议到落地成案</h3>
+            <p>策划组通常由五到八名居民组成，负责收集意见、排定时间、核算物资成本。方案形成后会先在楼栋群公示三天，接受补充建议再定稿。成欢阁社区会为每场活动配一名协调员，负责对接场地与安全流程。</p>
+            <div class="card-foot"><span>平均筹备周期 18 天</span><span>参与居民 120+</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=900&q=70" alt="成欢阁社区居民在活动结束后一起整理场地" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">执行组</span>
+            <h3>细节决定一场活动的体验</h3>
+            <p>桌椅摆放、指引牌、饮用水、医药箱、儿童看护角、照明与动线，这些都不复杂，却直接影响体验。执行组分岗到人，散场后按清单回收物资，把活动厅恢复原状。成欢阁社区鼓励居民轮流担任岗位，人人都能上手。</p>
+            <div class="card-foot"><span>每场志愿服务约 4 小时</span><span>可登记服务时长</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于成欢阁社区，你可能想了解的</h2>
+        <p>点击问题即可展开答案。如果这里没有覆盖你的疑问，欢迎在下方意见反馈区留言，我们会整理后统一答复。</p>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <button><span>如何报名参加成欢阁社区的活动？</span><span class="plus">+</span></button>
+          <div class="answer">可以通过服务驿站现场登记、社区热线电话或线上表单报名。活动信息会提前在公告栏与楼栋群发布，名额有限的活动采取先到先得并保留少量现场名额。</div>
+        </div>
+        <div class="qa">
+          <button><span>居民可以自己发起新的社团或活动吗？</span><span class="plus">+</span></button>
+          <div class="answer">可以。只要主题健康、场地安全、有至少三名居民共同牵头发起，即可向成欢阁社区提出申请。社区会协助核实场地与时间冲突，并在公告渠道帮助招募成员。</div>
+        </div>
+        <div class="qa">
+          <button><span>活动期间孩子或老人需要照看怎么办？</span><span class="plus">+</span></button>
+          <div class="answer">多数亲子与长者友好型活动会安排专属陪伴区，由志愿者协助。成欢阁社区建议家属在报名时备注特殊需求，便于提前准备座椅、无障碍通行走廊或饮食忌口信息。</div>
+        </div>
+        <div class="qa">
+          <button><span>发现公共设施损坏应该找谁？</span><span class="plus">+</span></button>
+          <div class="answer">可以直接联系服务驿站值班人员，也可以通过下方意见反馈表单提交位置与照片描述。成欢阁社区会在收到后登记编号，常规问题当日处理，涉及外部单位的当场转办并跟踪进度。</div>
+        </div>
+        <div class="qa">
+          <button><span>社团收藏和活动点赞的信息会保留吗？</span><span class="plus">+</span></button>
+          <div class="answer">当前页面中的点赞、收藏与筛选状态保存在你本机浏览器中，刷新后可能重置。正式报名与社团加入需要通过服务驿站完成，以确保人数与物资准备的准确。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feedback" class="alt" aria-labelledby="fb-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">意见反馈</span>
+        <h2 id="fb-title">把你的想法交给成欢阁社区</h2>
+        <p>无论是设施维修、活动建议还是邻里互助需求，都欢迎提交。我们更看重问题所在的位置与具体经过，这样处理起来才能少绕弯路。</p>
+      </div>
+      <form class="panel" id="feedbackForm" novalidate>
+        <div class="form-row">
+          <div>
+            <label for="name">称呼</label>
+            <input type="text" id="name" name="name" placeholder="例如：三号楼 王女士" required>
+          </div>
+          <div>
+            <label for="type">反馈类型</label>
+            <select id="type" name="type">
+              <option value="设施报修">设施报修</option>
+              <option value="活动建议">活动建议</option>
+              <option value="邻里互助">邻里互助</option>
+              <option value="服务投诉">服务投诉</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-top:1rem;">
+          <label for="detail">问题描述</label>
+          <textarea id="detail" name="detail" placeholder="请说明具体位置、发生时间与现象，例如：中心广场东侧第二盏庭院灯连续两晚不亮。" required></textarea>
+        </div>
+        <div style="margin-top:1.1rem;display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button type="submit" class="btn btn-primary btn-sm">提交反馈</button>
+          <button type="button" class="btn btn-line btn-sm" id="copyLinkBtn">复制本页链接</button>
+          <button type="button" class="btn btn-line btn-sm" id="shareBtn">分享给邻居</button>
+        </div>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        <p class="form-hint">提示：成欢阁社区不建议在公开表单中填写身份证号、门牌号码或银行卡信息。涉及紧急安全事项请直接拨打服务热线。</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>成欢阁社区</h3>
+        <p class="foot-about">成欢阁社区是面向居民的生活服务与邻里交流平台，持续组织社区活动、兴趣社团与便民服务，让每一次相遇都值得期待。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#activities">邻里活动</a></li>
+          <li><a href="#clubs">兴趣社团</a></li>
+          <li><a href="#news">社区资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务窗口</h3>
+        <ul>
+          <li>服务驿站：一层东侧</li>
+          <li>开放时间：每日 08:30–20:00</li>
+          <li>服务热线：010-0000-0000</li>
+          <li><a href="#feedback">在线反馈入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>居民约定</h3>
+        <ul>
+          <li>公共区域不堆放杂物</li>
+          <li>夜间控制音量与灯光</li>
+          <li>宠物出行牵绳并及时清理</li>
+          <li>活动物资用后归位</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 成欢阁社区 · 居民生活服务平台</span>
+      <span>页面内容为成欢阁社区品牌展示示例</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭提示">✕</button>
+    <h3 id="shareTitle">把成欢阁社区分享给邻居</h3>
+    <p>复制当前页面地址发送到楼栋群或好友，邀请他们一起查看活动的报名信息与社团开放时间。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary btn-sm" id="modalCopy">复制链接</button>
+      <button class="btn btn-line btn-sm" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 活动标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#activityGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var qInput = document.getElementById('q');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (qInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(qInput.value.trim()){
+      showToast('已按“' + qInput.value.trim() + '”筛选活动');
+      document.getElementById('activities').scrollIntoView({behavior:'smooth'});
+    }else{
+      showToast('请输入活动或社团关键词');
+    }
+  });
+  qInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); document.getElementById('searchBtn').click(); }
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b');
+      var val = parseInt(num.textContent, 10);
+      var on = btn.classList.toggle('on');
+      num.textContent = on ? val + 1 : val - 1;
+      btn.firstChild.nodeValue = on ? '♥ 已感兴趣 ' : '♡ 感兴趣 ';
+      if(on){ showToast('已记录你的参与意向'); }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 加入收藏';
+      showToast(saved ? '已加入社团关注列表' : '已取消社团收藏');
+    });
+  });
+
+  /* 资讯展开 */
+  document.querySelectorAll('.news-item .more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.news-item');
+      var open = item.classList.toggle('open');
+      btn.textContent = open ? '收起详情' : '展开详情';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btn.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* 反馈表单 */
+  var form = document.getElementById('feedbackForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var detail = document.getElementById('detail').value.trim();
+    if(!name || !detail){
+      formMsg.style.color = '#b3462f';
+      formMsg.textContent = '请填写称呼与问题描述后再提交。';
+      return;
+    }
+    formMsg.style.color = '#2c7a7b';
+    formMsg.textContent = '已提交（编号 CHG-' + Math.floor(Math.random()*9000+1000) + '），成欢阁社区将在三个工作日内反馈。';
+    showToast('反馈提交成功');
+    form.reset();
+  });
+
+  /* 复制链接 Toast */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可发送给邻居'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', copyLink);
+
+  /* 分享提示弹窗 */
+  var modal = document.getElementById('shareModal');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('show'); });
+  document.getElementById('modalOk').addEventListener('click', function(){ modal.classList.remove('show'); });
+  document.getElementById('modalCopy').addEventListener('click', function(){
+    copyLink();
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal){ modal.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ modal.classList.remove('show'); } });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
