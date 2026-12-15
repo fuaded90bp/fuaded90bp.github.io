@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金象影院_金象影院最新影讯_金象影院在线购票</title>
+<meta name="description" content="金象影院官方品牌站，提供最新影讯、热映影片、影厅配置、会员权益与在线购票指引，了解金象影院排片与优惠活动。">
+<meta name="keywords" content="金象影院,金象影院影讯,金象影院购票,金象影院会员">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#e08a2c;
+  --brand-3:#1f7a8c;
+  --ink:#17242e;
+  --ink-2:#46596a;
+  --line:#dbe3ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#1f7a4c;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,61,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.4vw,2.4rem)}
+h2{font-size:clamp(1.25rem,2.4vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.2rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  display:inline-block;
+}
+.nav-links{
+  display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;
+}
+.nav-links a{
+  padding:.5rem .75rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e9f1f7;color:var(--brand);outline:none}
+.burger{
+  display:none;margin-left:auto;
+  width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);
+}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#0f3d5c 0%,#12506f 45%,#1f7a8c 100%);
+  color:#fff;
+  padding:clamp(2.2rem,5vw,4rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;
+  background:radial-gradient(circle,rgba(224,138,44,.55),transparent 70%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero h1 em{font-style:normal;color:#ffd9a6}
+.hero p{color:#d7e8ef}
+.badge{
+  display:inline-block;padding:.28rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);font-size:.82rem;letter-spacing:.08em;
+  margin-bottom:1rem;border:1px solid rgba(255,255,255,.25);
+}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand-2);color:#231303;box-shadow:0 8px 20px rgba(224,138,44,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,138,44,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-facts{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-facts b{display:block;font-size:1.5rem;color:#ffd9a6}
+.hero-facts small{color:#bcd6e2;font-size:.82rem}
+.hero-media{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:4px solid rgba(255,255,255,.18);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head .kicker{
+  color:var(--brand-3);font-weight:700;font-size:.85rem;letter-spacing:.14em;
+  display:block;margin-bottom:.4rem;
+}
+
+/* movies grid */
+.grid{display:grid;gap:1.4rem}
+.cards{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(15,61,92,.05);
+  transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body h3{margin:0}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.15rem .6rem;border-radius:999px;
+  background:#e9f3f6;color:var(--brand-3);font-weight:600;margin-right:.35rem;
+}
+.meta{font-size:.82rem;color:#7a8b99;margin:0}
+.score{color:var(--brand-2);font-weight:700}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.6rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+  transition:all .18s;
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand-3)}
+.mini.active{background:var(--brand-2);border-color:var(--brand-2);color:#231303;font-weight:600}
+.like-count{font-variant-numeric:tabular-nums}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);
+}
+.chip:hover{border-color:var(--brand-3)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;background:#fff;
+}
+.search input{border:none;outline:none;font-size:.9rem;padding:.3rem 0;width:9rem;color:var(--ink);background:transparent}
+.empty{color:#8b9aa6;font-size:.9rem;padding:1rem 0;display:none}
+
+/* halls */
+.hall-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.hall{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;position:relative;overflow:hidden;
+}
+.hall::before{
+  content:"";position:absolute;top:0;left:0;width:100%;height:4px;
+  background:linear-gradient(90deg,var(--brand-2),var(--brand-3));
+}
+.hall h3{color:var(--brand)}
+.hall ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+.hall li{margin-bottom:.3rem}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4f8;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7fafc}
+td .price{color:var(--brand-2);font-weight:700}
+td .mini{padding:.22rem .7rem}
+
+/* membership band */
+.band{
+  background:linear-gradient(120deg,#0f3d5c,#1f7a8c);color:#fff;
+  border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.band h2{color:#fff}
+.band p{color:#cfe4ec}
+.band ul{margin:0;padding-left:1.1rem;color:#d9ecf2;font-size:.94rem}
+.band li{margin-bottom:.5rem}
+.band .card-lite{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:16px;padding:1.4rem;
+}
+.band .card-lite b{color:#ffd9a6;font-size:1.6rem;display:block}
+
+/* faq */
+.faq-item{
+  border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand-3);font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;margin:0}
+
+/* news */
+.news-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;
+}
+.news time{font-size:.8rem;color:#8b9aa6;display:block;margin-bottom:.4rem}
+.news h3{font-size:1.05rem;color:var(--brand)}
+.news p{font-size:.92rem;margin:0}
+
+/* footer */
+footer.site{
+  background:#0d2f47;color:#c7d8e2;padding:2.6rem 0 1.6rem;font-size:.9rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#c7d8e2;display:block;padding:.16rem 0}
+footer.site a:hover{color:#ffd9a6}
+.copy{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9db6c5;
+}
+.copy button{
+  background:none;border:1px solid rgba(255,255,255,.3);color:#c7d8e2;
+  border-radius:999px;padding:.35rem .9rem;cursor:pointer;font-size:.82rem;
+}
+.copy button:hover{border-color:#ffd9a6;color:#ffd9a6}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#17242e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:200;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,30,45,.6);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:150;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;
+  padding:1.8rem;box-shadow:0 20px 50px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{color:var(--brand);margin-bottom:.6rem}
+.modal p{font-size:.92rem}
+.modal .close{
+  position:absolute;top:.9rem;right:1rem;background:none;border:none;font-size:1.4rem;
+  cursor:pointer;color:#8b9aa6;line-height:1;
+}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  display:none;align-items:center;justify-content:center;z-index:120;
+  box-shadow:0 8px 20px rgba(15,61,92,.3);
+}
+#toTop.show{display:flex}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    display:none;position:absolute;top:64px;left:0;right:0;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.1rem;box-shadow:0 12px 24px rgba(15,61,92,.08);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem;border-radius:8px}
+  .search{margin-left:0;width:100%}
+  .search input{width:100%}
+  .filter-bar .search{order:5}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-facts{gap:1.1rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>金象影院</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span aria-hidden="true"></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#hot">热映影讯</a>
+      <a href="#halls">影厅配置</a>
+      <a href="#schedule">今日排片</a>
+      <a href="#member">会员权益</a>
+      <a href="#news">影院动态</a>
+      <a href="#faq">常见问题</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">城市光影生活 · 2026 冬季档</span>
+        <h1 id="heroTitle">金象影院：把每一场电影，都变成值得期待的<em>两小时</em></h1>
+        <p>金象影院以稳定放映品质、沉浸式声音系统和舒适的观影座椅，成为不少影迷周末的固定去处。从主流商业片到艺术电影专场，从亲子动画到深夜首映，金象影院为不同观众准备了差异化的排片与观影服务。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#schedule">查看今日排片</a>
+          <a class="btn btn-ghost" href="#member">了解会员权益</a>
+        </div>
+        <div class="hero-facts">
+          <div><b>12</b><small>在营影厅</small></div>
+          <div><b>4K</b><small>激光放映</small></div>
+          <div><b>7.1</b><small>环绕声系统</small></div>
+          <div><b>2800+</b><small>舒适座位</small></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="金象影院影厅内的红色座椅与银幕放映环境" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 热映影讯 -->
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">NOW SHOWING</span>
+        <h2 id="hotTitle">金象影院热映影讯</h2>
+        <p>以下为金象影院近期重点排映影片，涵盖剧情、科幻、动画与悬疑类型。点击标签可筛选类型，输入片名可快速定位，方便观众在到店前完成观影决策。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-type="all">全部</button>
+        <button class="chip" data-type="剧情">剧情</button>
+        <button class="chip" data-type="科幻">科幻</button>
+        <button class="chip" data-type="动画">动画</button>
+        <button class="chip" data-type="悬疑">悬疑</button>
+        <div class="search">
+          <label class="sr-only" for="movieSearch">搜索影片</label>
+          <input id="movieSearch" type="search" placeholder="搜索片名…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid cards" id="movieGrid">
+
+        <article class="card" data-type="剧情" data-title="长夜灯塔">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="金象影院热映剧情片长夜灯塔的电影感画面" loading="lazy">
+          <div class="card-body">
+            <div><span class="tag">剧情</span><span class="tag">2D</span></div>
+            <h3>长夜灯塔</h3>
+            <p class="meta">片长 118 分钟 · 金象影院 3 号厅</p>
+            <p>以海岸小镇为背景的现实题材作品，情感克制而细腻，适合偏好慢节奏叙事的观众。</p>
+            <div class="card-actions">
+              <button class="mini like" data-base="126">推荐 <span class="like-count">126</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-title="轨道之外">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=70" alt="金象影院科幻影片轨道之外的太空视觉画面" loading="lazy">
+          <div class="card-body">
+            <div><span class="tag">科幻</span><span class="tag">IMAX</span></div>
+            <h3>轨道之外</h3>
+            <p class="meta">片长 134 分钟 · 金象影院 1 号激光厅</p>
+            <p>硬核太空设定与家庭情感线并行，高帧率版本在金象影院激光厅呈现更稳定的运动画面。</p>
+            <div class="card-actions">
+              <button class="mini like" data-base="248">推荐 <span class="like-count">248</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-title="云上的邮差">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="金象影院亲子动画云上的邮差的温暖银幕画面" loading="lazy">
+          <div class="card-body">
+            <div><span class="tag">动画</span><span class="tag">亲子</span></div>
+            <h3>云上的邮差</h3>
+            <p class="meta">片长 96 分钟 · 金象影院 6 号亲子厅</p>
+            <p>适合家庭观众一同观看的成长故事，配乐温暖，金象影院亲子厅提供儿童增高坐垫。</p>
+            <div class="card-actions">
+              <button class="mini like" data-base="189">推荐 <span class="like-count">189</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-title="第七扇窗">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="金象影院悬疑片第七扇窗的暗调电影场景" loading="lazy">
+          <div class="card-body">
+            <div><span class="tag">悬疑</span><span class="tag">2D</span></div>
+            <h3>第七扇窗</h3>
+            <p class="meta">片长 109 分钟 · 金象影院 5 号厅</p>
+            <p>密闭空间叙事，节奏紧凑，音效设计在环绕系统下层次清晰，适合喜欢推理的观众。</p>
+            <div class="card-actions">
+              <button class="mini like" data-base="203">推荐 <span class="like-count">203</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-title="夏日放映室">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="金象影院剧情片夏日放映室的影院放映光束" loading="lazy">
+          <div class="card-body">
+            <div><span class="tag">剧情</span><span class="tag">艺术</span></div>
+            <h3>夏日放映室</h3>
+            <p class="meta">片长 112 分钟 · 金象影院 8 号艺术厅</p>
+            <p>以一家老影院为舞台的作品，金象影院艺术厅安排每周两场，附带映后交流环节。</p>
+            <div class="card-actions">
+              <button class="mini like" data-base="97">推荐 <span class="like-count">97</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-title="液态记忆">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="金象影院科幻片液态记忆的未来城市质感画面" loading="lazy">
+          <div class="card-body">
+            <div><span class="tag">科幻</span><span class="tag">杜比</span></div>
+            <h3>液态记忆</h3>
+            <p class="meta">片长 126 分钟 · 金象影院 2 号杜比厅</p>
+            <p>声音设计是这部影片的看点之一，金象影院杜比厅让低频推进与空间包围更具层次。</p>
+            <div class="card-actions">
+              <button class="mini like" data-base="175">推荐 <span class="like-count">175</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的影片，换一个关键词试试。</p>
+      <div class="btn-row">
+        <button class="mini" id="moreMovies">加载更多场次</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影厅配置 -->
+  <section id="halls" aria-labelledby="hallTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">AUDITORIUM</span>
+        <h2 id="hallTitle">金象影院的影厅与设备配置</h2>
+        <p>金象影院在影厅设计上做了区分：激光巨幕厅主打大画幅与高亮度，杜比厅强调声音细节，亲子厅照顾家庭观众，艺术厅则更适合交流型观影。不同影厅的放映标准与座椅配置如下。</p>
+      </div>
+      <div class="grid hall-grid">
+        <div class="hall">
+          <h3>1 号激光巨幕厅</h3>
+          <p>银幕尺寸在同城影院中属于较大规格，配备 4K 激光放映机与高增益银幕，画面亮度在 3D 影片下仍能保持稳定。</p>
+          <ul>
+            <li>银幕尺寸：22 米 × 12 米</li>
+            <li>座位：420 个，阶梯排布</li>
+            <li>适合：科幻、动作、大场面影片</li>
+          </ul>
+        </div>
+        <div class="hall">
+          <h3>2 号杜比环绕厅</h3>
+          <p>以声音表现为主打，扬声器布局经过多点调校，低频与环绕声的衔接自然，适合重视配乐与音效的影片。</p>
+          <ul>
+            <li>音频系统：7.1 声道</li>
+            <li>座位：260 个，带扶手杯架</li>
+            <li>适合：悬疑、音乐类、声音设计突出作品</li>
+          </ul>
+        </div>
+        <div class="hall">
+          <h3>6 号亲子厅</h3>
+          <p>灯光与音量做了柔性处理，走道更宽，配备儿童增高坐垫，方便家庭观众在观影过程中进出。</p>
+          <ul>
+            <li>座位：150 个，含连排家庭座</li>
+            <li>服务：儿童坐垫、亲子套餐</li>
+            <li>适合：动画、家庭题材影片</li>
+          </ul>
+        </div>
+        <div class="hall">
+          <h3>8 号艺术交流厅</h3>
+          <p>座位数较少，放映后常保留交流空间，金象影院不定期在此组织映后讨论与主题放映。</p>
+          <ul>
+            <li>座位：96 个，可移动座椅</li>
+            <li>服务：映后交流、沙龙活动</li>
+            <li>适合：艺术片、纪录片与经典修复</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 今日排片 -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SCHEDULE · 12 月 3 日</span>
+        <h2 id="scheduleTitle">金象影院今日排片参考</h2>
+        <p>以下为金象影院 2026 年 12 月 3 日的部分场次安排，实际放映时间以影城前台与线上购票渠道为准。建议观众提前 15 分钟到场取票。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">金象影院今日排片表</caption>
+          <thead>
+            <tr><th scope="col">影片</th><th scope="col">影厅</th><th scope="col">开场时间</th><th scope="col">版本</th><th scope="col">参考票价</th><th scope="col">操作</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>轨道之外</td><td>1 号激光巨幕厅</td><td>10:20</td><td>4K 激光</td><td><span class="price">¥68</span></td><td><button class="mini fav" aria-pressed="false">收藏</button></td></tr>
+            <tr><td>云上的邮差</td><td>6 号亲子厅</td><td>11:05</td><td>2D</td><td><span class="price">¥45</span></td><td><button class="mini fav" aria-pressed="false">收藏</button></td></tr>
+            <tr><td>长夜灯塔</td><td>3 号厅</td><td>13:40</td><td>2D</td><td><span class="price">¥52</span></td><td><button class="mini fav" aria-pressed="false">收藏</button></td></tr>
+            <tr><td>液态记忆</td><td>2 号杜比厅</td><td>15:10</td><td>杜比</td><td><span class="price">¥72</span></td><td><button class="mini fav" aria-pressed="false">收藏</button></td></tr>
+            <tr><td>第七扇窗</td><td>5 号厅</td><td>16:30</td><td>2D</td><td><span class="price">¥48</span></td><td><button class="mini fav" aria-pressed="false">收藏</button></td></tr>
+            <tr><td>夏日放映室</td><td>8 号艺术交流厅</td><td>19:00</td><td>2D</td><td><span class="price">¥58</span></td><td><button class="mini fav" aria-pressed="false">收藏</button></td></tr>
+            <tr><td>轨道之外</td><td>1 号激光巨幕厅</td><td>21:20</td><td>4K 激光</td><td><span class="price">¥68</span></td><td><button class="mini fav" aria-pressed="false">收藏</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="meta" style="margin-top:.9rem">温馨提示：金象影院会员在周二与周四可享受指定场次价格优惠，具体以会员页面说明为准。</p>
+    </div>
+  </section>
+
+  <!-- 会员权益 -->
+  <section id="member" aria-labelledby="memberTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="memberTitle">金象影院会员权益</h2>
+          <p>金象影院为常客准备了分层会员体系，从观影频次到附加服务都有相应设计，适合学生、上班族与家庭观众选择。</p>
+          <ul>
+            <li>会员日特价：每周二全场统一优惠价，节假日除外</li>
+            <li>积分累积：购票与卖品消费均可累计积分，可兑换观影券</li>
+            <li>优先选座：热门场次开放提前 48 小时选座</li>
+            <li>生日礼遇：会员生日当月可领取一张指定场次观影券</li>
+            <li>家庭套票：亲子厅搭配卖品套餐，适合两至三人出行</li>
+          </ul>
+        </div>
+        <div class="card-lite">
+          <p style="margin-bottom:.4rem;color:#cfe4ec">本月会员到店平均可节省</p>
+          <b>¥26</b>
+          <p style="margin-top:.6rem">金象影院会员权益以实际到店消费与小票为准。开通与查询可在影城前台或官方购票渠道完成，会员信息与购票记录同步更新。</p>
+          <button class="btn btn-primary" id="memberBtn" style="margin-top:.6rem">领取会员权益说明</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影院动态 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">NEWS</span>
+        <h2 id="newsTitle">金象影院近期动态</h2>
+        <p>围绕金象影院的放映安排、设备维护与影迷活动，这里整理了近期的几条信息，方便观众了解影城的运营节奏。</p>
+      </div>
+      <div class="grid news-grid">
+        <article class="news">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>1 号巨幕厅完成年度校准</h3>
+          <p>金象影院 1 号激光巨幕厅完成年度画面与声音校准，亮度和色彩一致性做了复检，近期科幻与动作类影片将在该厅集中排映。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+          <h3>艺术交流厅推出冬季专题放映</h3>
+          <p>金象影院 8 号艺术交流厅在十二月安排冬季专题放映，以经典修复影片为主，每场放映后保留约二十分钟交流时间。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>亲子厅新增儿童坐垫与阅读角</h3>
+          <p>金象影院亲子厅新增一批儿童增高坐垫，并在等候区设置小型阅读角，为带孩子的家庭观众提供更从容的候场体验。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-05">2026 年 11 月 5 日</time>
+          <h3>会员积分兑换通道优化</h3>
+          <p>金象影院会员积分兑换流程完成优化，兑换记录与购票记录统一展示，会员可在个人中心查看积分明细与可用券。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于金象影院的常见问题</h2>
+        <p>整理观众在到店前后最常询问的几个问题，涵盖取票、退改、停车与儿童观影等场景。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">金象影院可以提前多久取票？</button>
+        <div class="faq-a"><p>一般在开场前 30 分钟开放取票，节假日与首映场会适当提前。建议观众提前 15 分钟到场，避免开场后寻找座位影响他人观影。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">购票后可以退改吗？</button>
+        <div class="faq-a"><p>金象影院按各购票渠道规则执行退改，通常在开场前一定时间内可申请，具体以购票页面提示为准。会员可优先咨询前台协助处理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">带孩子看电影需要注意什么？</button>
+        <div class="faq-a"><p>金象影院亲子厅提供儿童增高坐垫，建议选择动画或家庭题材影片。观影过程中请照顾好孩子，避免在影厅内走动影响其他观众。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">影院附近有停车位吗？</button>
+        <div class="faq-a"><p>金象影院所在商业区设有地下停车场，观影观众可凭票根咨询前台了解停车优惠方式，节假日车位较紧张，建议提前到达。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">会员权益可以转赠吗？</button>
+        <div class="faq-a"><p>金象影院会员权益与账户绑定，观影券类权益在有效期内可用于同场次同行观影，具体使用范围以券面说明为准。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>金象影院</h3>
+        <p style="color:#9db6c5">金象影院致力于为城市观众提供稳定的放映品质与舒适的观影环境，从热映影讯到会员服务，持续完善每一个观影细节。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#hot">热映影讯</a>
+        <a href="#halls">影厅配置</a>
+        <a href="#schedule">今日排片</a>
+        <a href="#member">会员权益</a>
+      </div>
+      <div>
+        <h3>服务信息</h3>
+        <a href="#news">影院动态</a>
+        <a href="#faq">常见问题</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 金象影院 · 页面信息仅供参考，实际以影城现场为准</span>
+      <button id="copyLink" type="button">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">会员权益说明</h3>
+    <p id="modalBody">金象影院会员可在周二会员日享受指定场次优惠，积分可兑换观影券与卖品折扣。开通与查询请前往影城前台或官方购票渠道，会员信息与购票记录同步更新。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"金象影院",
+  "description":"金象影院官方品牌站，提供最新影讯、热映影片、影厅配置、会员权益与今日排片参考。",
+  "url":"https://www.example.com/jinxiang-cinema",
+  "image":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70",
+  "priceRange":"¥45-¥72",
+  "openingHours":"10:00-24:00",
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"4K 激光放映","value":true},
+    {"@type":"LocationFeatureSpecification","name":"7.1 环绕声","value":true},
+    {"@type":"LocationFeatureSpecification","name":"亲子厅","value":true}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 点赞 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var countEl=likeBtn.querySelector('.like-count');
+      var base=parseInt(likeBtn.getAttribute('data-base'),10);
+      var current=parseInt(countEl.textContent,10);
+      if(likeBtn.classList.contains('active')){
+        countEl.textContent=base;
+        likeBtn.classList.remove('active');
+        toast('已取消推荐');
+      }else{
+        countEl.textContent=current+1;
+        likeBtn.classList.add('active');
+        toast('感谢你的推荐');
+      }
+      return;
+    }
+
+    /* 收藏状态切换 */
+    var favBtn=e.target.closest('.fav');
+    if(favBtn){
+      var pressed=favBtn.getAttribute('aria-pressed')==='true';
+      favBtn.setAttribute('aria-pressed',pressed?'false':'true');
+      favBtn.classList.toggle('active',!pressed);
+      favBtn.textContent=pressed?'收藏':'已收藏';
+      toast(pressed?'已取消收藏':'已加入收藏');
+    }
+  });
+
+  /* 影片类型筛选 + 搜索过滤 */
+  var chips=document.querySelectorAll('.chip');
+  var searchInput=document.getElementById('movieSearch');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var activeType='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var type=card.getAttribute('data-type');
+      var title=card.getAttribute('data-title').toLowerCase();
+      var okType=(activeType==='all'||type===activeType);
+      var okKw=(kw===''||title.indexOf(kw)>-1);
+      if(okType&&okKw){
+        card.style.display='';
+        visible++;
+      }else{
+        card.style.display='none';
+      }
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      activeType=chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 加载更多（提示反馈） */
+  document.getElementById('moreMovies').addEventListener('click',function(){
+    toast('更多场次将在开售前同步更新');
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,body){
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('memberBtn').addEventListener('click',function(){
+    openModal('会员权益说明','金象影院会员可在周二会员日享受指定场次优惠，积分可兑换观影券与卖品折扣。开通与查询请前往影城前台或官方购票渠道，会员信息与购票记录同步更新。');
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制');},function(){toast('复制失败，请手动复制');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('页面链接已复制');}catch(err){toast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
